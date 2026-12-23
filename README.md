@@ -10,6 +10,8 @@ I'm studying B.Tech in AI and ML at Pimpri Chinchwad University, Pune (2023 to 2
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-14246B?style=for-the-badge&logo=vercel&logoColor=white)](https://vedantjadhav-ai.vercel.app) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-D99A00?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/vedantjadhav701) [![LinkedIn](https://img.shields.io/badge/LinkedIn-00706B?style=for-the-badge)](https://linkedin.com/in/vedantjadhav-ai) [![X](https://img.shields.io/badge/@vedant____701-14246B?style=for-the-badge&logo=x&logoColor=white)](https://x.com/vedant__701) [![Instagram](https://img.shields.io/badge/Instagram-C8105C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vedanttech.ai) [![Email](https://img.shields.io/badge/Email-00706B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedantjadhav1414@gmail.com)
 
+![Profile views](https://komarev.com/ghpvc/?username=VedantJadhav701&label=Profile+views&color=14246B&style=for-the-badge)
+
 ## Selected work
 
 | Project | What it does |
@@ -44,6 +46,13 @@ I'm studying B.Tech in AI and ML at Pimpri Chinchwad University, Pune (2023 to 2
 - [Quant Risk Engine](https://github.com/VedantJadhav701/Quant-Research-Risk-Engine-Web-Application): portfolio risk analysis with Monte Carlo simulation
 
 </details>
+
+## GitHub activity
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/github-stats-mobile.svg"/>
+  <img src="./assets/github-stats.svg" width="100%" alt="GitHub activity over the last year: contribution calendar, current streak, commits, stars, public repositories, main languages and contributions by month"/>
+</picture>
 
 ## Writing
 
