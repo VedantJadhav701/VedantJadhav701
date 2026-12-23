@@ -1,346 +1,120 @@
-<div align="center">
-  <img src="./image.png" width="100%" alt="Header Banner"/>
-</div>
+<p>
+<a href="https://vedantjadhav-ai.vercel.app">
+  <img src="./assets/banner.webp" width="100%" alt="Vedant Jadhav. I'm an AI engineer, building in AI infra, post-training, and custom models."/>
+</a>
+</p>
 
-<br/>
+I train and fine-tune language models, build RAG and agent systems, and work on computer vision, voice assistants and deployment. I like taking an idea from a paper to something people can open and use, including on a phone, a laptop or a single GPU.
 
-<div align="center">
+I'm studying B.Tech in AI and ML at Pimpri Chinchwad University, Pune (2023 to 2027), and I'm **open to AI engineering roles and research collaborations**.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F6E56,100:185FA5&height=220&section=header&text=Vedant%20Sanjay%20Jadhav&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20Engineer%20%E2%80%A2%20LLM%20Research%20%E2%80%A2%20Agentic%20AI&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-14246B?style=for-the-badge&logo=vercel&logoColor=white)](https://vedantjadhav-ai.vercel.app) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-D99A00?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/vedantjadhav701) [![LinkedIn](https://img.shields.io/badge/LinkedIn-00706B?style=for-the-badge)](https://linkedin.com/in/vedantjadhav-ai) [![X](https://img.shields.io/badge/@vedant____701-14246B?style=for-the-badge&logo=x&logoColor=white)](https://x.com/vedant__701) [![Instagram](https://img.shields.io/badge/Instagram-C8105C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vedanttech.ai) [![Email](https://img.shields.io/badge/Email-00706B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedantjadhav1414@gmail.com)
 
-</div>
+## Selected work
 
-<div align="center">
+| Project | What it does |
+| :--- | :--- |
+| **[Vedahi](https://vedahi.dpulsai.com)** | AI tutor for Classes 6 to 12, built at DPulseAI. Answers maths and science questions step by step in English and 10 Indian languages. <br/> **82.0% on GSM8K-Indic** |
+| **[AMD&nbsp;LLM&nbsp;Lab](https://amd-llm-lab.vercel.app)** <br/> [Code](https://github.com/VedantJadhav701/AMD_LLM_LAB) | Tells you whether a language model fits your GPU, and how fast it should run, before you download it. <br/> **57 measured runs on an MI300X, 0.5B to 32B** |
+| **[SparkAI&#8209;50M](https://huggingface.co/vedantjadhav701/SparkAI-50M-Instruct)** <br/> [Code](https://github.com/VedantJadhav701/SparkAI) | A hybrid Mamba-2 and attention language model, from data preparation to instruction tuning. <br/> **Trained from scratch on one GPU** |
+| **[AgriEdge&nbsp;AI](https://github.com/VedantJadhav701/AgriEdge-AI)** | Photograph a leaf and it names the disease, then explains what to do. Runs offline on Android. <br/> **92.5% top-1 over 103 classes, under 600 MB RAM** |
+| **[Edge&nbsp;AI](https://github.com/VedantJadhav701/Edge-AI)** | Android app that runs language models with no internet connection. <br/> **8B model at about 18.5 tokens/s on a Moto G54** |
+| **[AutoStack&nbsp;AI](https://autostack-ai.vercel.app)** <br/> [Code](https://github.com/VedantJadhav701/Autonomous_ML_Builder) | Turns a spreadsheet into a trained model with an API, explains each prediction, and warns you about columns that leak the answer. |
+| **[OpenDot&#8209;Local](https://opendot-local.vercel.app)** <br/> [Code](https://github.com/VedantJadhav701/opendot-local) | Desktop agent for Windows and macOS that runs on your own models, works in a sandbox and asks before it acts. |
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=1D9E75&center=true&vCenter=true&width=750&lines=Building+Production-Grade+AI+Systems;LLMs+%7C+Agentic+AI+%7C+RAG+Pipelines;Mamba+&amp;+State+Space+Models;Model+Optimization+%7C+Local+Inference;Applied+AI+Research+%7C+MLOps)](https://git.io/typing-svg)
+### In development
 
-</div>
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-vedantjadhav--ai.vercel.app-0F6E56?style=for-the-badge&logo=vercel&logoColor=white)](https://vedantjadhav-ai.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vedant%20Jadhav-185FA5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vedantjadhav-ai)
-[![GitHub](https://img.shields.io/badge/GitHub-VedantJadhav701-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VedantJadhav701)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--6784--9511-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-6784-9511)
-[![Email](https://img.shields.io/badge/Email-vedantjadhav1414%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedantjadhav1414@gmail.com)
-
-</div>
-
----
-
-## 🧠 About Me
-
-I'm an **AI Systems Engineer and Machine Learning Researcher** focused on transitioning intelligent systems from theoretical research prototypes into optimized, production-grade deployments.
-
-Currently pursuing my **B.Tech. in Artificial Intelligence & Machine Learning at Pimpri Chinchwad University, Pune** (2023–27).
-
-My engineering and research interests lie at the intersection of:
-- **Efficient Deep Learning** (Mamba/SSMs, KV-Cache Quantization, Knowledge Distillation)
-- **Domain-Specific Language Models** (Medical, Educational, Financial & Telecom Reasoning)
-- **Agentic Architectures** (Autonomous Workflows, Planner-Specialist Coordination, Multi-Agent Systems)
-- **MLOps & Infrastructure** (Dockerized inference pipelines, statistical drift monitoring, sub-10ms serving)
-
-```python
-vedant = {
-    "role": "AI Systems Engineer / ML Researcher",
-    "education": "B.Tech. AI & ML (PCU, Pune)",
-    "current_status": "AI Engineer Intern @ Tech Mahindra",
-    "core_stack": ["Python", "PyTorch", "Hugging Face", "LangGraph", "FastAPI", "Docker", "Ollama"],
-    "mission": "To design and deploy highly efficient, reliable, and localized AI models under constrained compute."
-}
-```
-
----
-
-## 💼 Professional Experience
-
-<table>
-  <tr>
-    <td width="20%" align="center">
-      <br/>
-      <img src="https://img.shields.io/badge/Tech_Mahindra-Intern-185FA5?style=for-the-badge" alt="Tech Mahindra Logo"/><br/>
-      <sub><b>Jun 2026 — Present</b></sub><br/>
-      <sub>Pune, India</sub>
-    </td>
-    <td>
-      <h3>Young AI Engineer Intern — Indus Project</h3>
-      <ul>
-        <li>Leading key model experimentation, evaluation, and system design for Tech Mahindra's flagship <b>Indus</b> initiative.</li>
-        <li>Training and deploying <b>Domain-Specific Language Models (DSLMs)</b> and <b>Vision-Language Models (VLMs)</b> under strict hardware constraints, utilizing <b>NVIDIA Nemotron 3.5</b> for LLM optimization.</li>
-        <li>Architecting highly performant <b>RAG pipelines</b>, semantic retrieval models, and multi-agent workflows using PyTorch, LangGraph, FastAPI, and Ollama.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="20%" align="center">
-      <br/>
-      <img src="https://img.shields.io/badge/DPulseAI-Intern-0F6E56?style=for-the-badge" alt="DPulseAI Logo"/><br/>
-      <sub><b>Oct 2025 — Apr 2026</b></sub><br/>
-      <sub>Pune, India</sub>
-    </td>
-    <td>
-      <h3>AI Engineer Intern</h3>
-      <ul>
-        <li>Built production Generative AI and RAG platforms, improving retrieval accuracy by <b>35%</b> and cutting latency by <b>45%</b> using hybrid chunking and reranking.</li>
-        <li>Architected containerized LLM serving infrastructures using GitHub Actions, Docker Registry, and Kubernetes, implementing automated canary deployments (reducing deploy time to <b>&lt;10 minutes</b>).</li>
-        <li>Optimized inference footprint on consumer-grade hardware through <b>KV-cache quantization</b> and structured drift monitoring.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🔬 Research & Publications
-
-<table>
-  <thead>
-    <tr>
-      <th width="15%">Type</th>
-      <th width="65%">Paper Details</th>
-      <th width="20%">Access</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><span align="center"><b>📄 Published</b></span></td>
-      <td>
-        <b>Ensemble and Hybrid ML Approaches for Renewable Energy Forecasting</b><br/>
-        <i>IJEMS 2025 / AIP Publishing • Scopus Indexed • Best Paper Award at ICCTVB-25</i>
-      </td>
-      <td>
-        <a href="https://doi.org/10.5281/zenodo.20040403">
-          <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20040403-0F6E56?style=flat-square&logo=doi&logoColor=white" alt="DOI Badge"/>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td><span align="center"><b>🧪 Preprint</b></span></td>
-      <td>
-        <b>PhysicalMamba: State Space Models for Physical Planning and Robotic Task Execution</b><br/>
-        <i>SSMs for high-dimensional sequence-to-action planning in physical agents.</i>
-      </td>
-      <td>
-        <a href="https://doi.org/10.5281/zenodo.20807261">
-          <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20807261-185FA5?style=flat-square&logo=doi&logoColor=white" alt="DOI Badge"/>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td><span align="center"><b>🧪 Preprint</b></span></td>
-      <td>
-        <b>RecursiveMAS: A Recursive Multi-Agent Latent Coordination Framework for Embodied Task Optimization</b><br/>
-        <i>Recursive multi-agent architectures for decentralized sequence optimization.</i>
-      </td>
-      <td>
-        <a href="https://doi.org/10.5281/zenodo.20097645">
-          <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20097645-185FA5?style=flat-square&logo=doi&logoColor=white" alt="DOI Badge"/>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td><span align="center"><b>🔍 Review</b></span></td>
-      <td>
-        <b>Small Language Models for Clinical Reasoning and Medical Decision Alignment</b><br/>
-        <i>Exploration of LLaMA, BioMistral, Med42v2, and Qwen for local medical alignment.</i>
-      </td>
-      <td>
-        <img src="https://img.shields.io/badge/Under%20Review-In%20Progress-orange?style=flat-square" alt="Under Review Badge"/>
-      </td>
-    </tr>
-  </tbody>
-</table>
+- **Mobile inference engine.** A C++ engine for running small language models on budget Android phones. On a Moto G54 with Qwen2.5-1.5B it writes about as fast as llama.cpp on its default settings, using 95 MB of private memory instead of 1,031 MB. [Read how it works](https://vedantjadhav-ai.vercel.app/writing/a-phone-llm-engine-with-a-tenth-of-the-memory)
+- **[Maya](https://github.com/VedantJadhav701/maya-desktop-assistant).** A voice assistant for Windows that opens apps, types for you, reads your screen and takes meeting notes. Everything runs on a laptop with a 4 GB GPU.
 
 <details>
-  <summary><b>📚 Additional Research Preprints (Click to Expand)</b></summary>
-  <br/>
-  <ul>
-    <li>
-      <b>Finance-Aware Knowledge Distillation on Consumer Hardware: Achieving Reliable Financial Reasoning with 4GB VRAM</b><br/>
-      Distilling large financial LLMs into small models fit for edge devices. 
-      <a href="https://doi.org/10.5281/zenodo.19943872"><i>[DOI: 10.5281/zenodo.19943872]</i></a>
-    </li>
-    <li>
-      <b>When Small Samples Mislead: Uncovering Performance Collapse in Financial Language Models Through Progressive Evaluation Scaling</b><br/>
-      Addressing scaling evaluation bottlenecks in domain-specific financial language models.
-      <a href="https://doi.org/10.5281/zenodo.19945937"><i>[DOI: 10.5281/zenodo.19945937]</i></a>
-    </li>
-    <li>
-      <b>ML Models to Predict Levulinic Acid Production from Sugarcane Bagasse</b><br/>
-      Scientific ML modeling of biomass conversion processes.
-      <a href="https://doi.org/10.5281/zenodo.20041243"><i>[DOI: 10.5281/zenodo.20041243]</i></a>
-    </li>
-    <li>
-      <b>Machine-Learning-Based Optimization of Decarbonisation Process of Magnesium Extraction from Dolomite</b><br/>
-      Predictive modeling for decarbonization and industrial process optimization.
-      <a href="https://doi.org/10.5281/zenodo.20040588"><i>[DOI: 10.5281/zenodo.20040588]</i></a>
-    </li>
-  </ul>
+<summary><b>More projects</b></summary>
+
+<br/>
+
+- [Vidya 1.7B](https://huggingface.co/vedantjadhav701/edu-qwen-1.7b-merged): a model tuned for NCERT science and maths in 11 Indian languages
+- [Research Jarvis](https://github.com/VedantJadhav701/Research-Jarvis): watches arXiv, searches your own papers and answers with citations
+- [WinFix OmniAgent](https://github.com/VedantJadhav701/winfix-omniagent): agents that diagnose Windows problems, with a safety check before each tool runs
+- [TinyVLM](https://github.com/VedantJadhav701/TinyVLM): a small vision language model for captioning and visual questions
+- [Demand Intelligence](https://demand-ai.vercel.app/): forecasts demand from past sales and explains the trend ([code](https://github.com/VedantJadhav701/ai-demand-intelligence-platform))
+- [Developer Code Intelligence Agent](https://github.com/VedantJadhav701/Developer-Code-Intelligence-Agent): an offline coding agent that finds bugs, writes fixes and tests them
+- [Antigravity Runtime](https://github.com/VedantJadhav701/antigravity-runtime): a local runtime for scheduling and supervising agent tasks
+- [LLM KV Optimizer](https://github.com/VedantJadhav701/llm-kv-optimizer): experiments in shrinking the KV cache for longer context
+- [EcoGuard](https://github.com/VedantJadhav701/ecoguard_mlops): waste classification with a full MLOps pipeline
+- [Quant Risk Engine](https://github.com/VedantJadhav701/Quant-Research-Risk-Engine-Web-Application): portfolio risk analysis with Monte Carlo simulation
+
 </details>
 
----
+## Writing
 
-## 🚀 Featured Projects
+- [Same speed, a tenth of the memory: writing my own LLM engine for a phone](https://vedantjadhav-ai.vercel.app/writing/a-phone-llm-engine-with-a-tenth-of-the-memory)
+- [What 57 LLM runs on an AMD MI300X taught me about memory and speed](https://vedantjadhav-ai.vercel.app/writing/57-llm-runs-on-an-mi300x)
+- [Better labels beat a bigger model: teaching a phone to read crop disease](https://vedantjadhav-ai.vercel.app/writing/better-labels-beat-a-bigger-model)
 
-<div align="center">
+## Experience
 
-| Project Name | Scope & Core Contribution | Tech Stack | Deliverables |
-| :--- | :--- | :--- | :--- |
-| **[SparkAI-50M-A100](https://huggingface.co/vedantjadhav701/SparkAI-50M-Instruct)** | **Hybrid Mamba-Transformer LLM** trained from scratch on a single NVIDIA A100 (80GB). Blends Mamba-2 & Grouped Query Attention (GQA). | `PyTorch` `Mamba-2` `GQA` `HF` | [🤗 Model Repo](https://huggingface.co/vedantjadhav701/SparkAI-50M-Instruct) |
-| **[Vidya LLM](https://github.com/VedantJadhav701)** | **1.7B Multilingual Educational LLM** fine-tuned for NCERT curricula. Operates across 11 Indian languages with 93.3% aggregate accuracy. | `Transformers` `LoRA` `Gradio` | [🌐 Live Demo](https://vidya-edu.vercel.app/) |
-| **[AutoStack AI](https://autostack-ai.vercel.app/)** | **Autonomous MLOps Lifecycle Platform** that converts raw CSV datasets into deployable low-latency APIs with SHAP feature explainability. | `Scikit-learn` `FastAPI` `Docker` | [🌐 Live Demo](https://autostack-ai.vercel.app/) |
-| **[WinFix OmniAgent](https://github.com/VedantJadhav701)** | **Evidence-Driven Windows Diagnostics Agent** executing safety-gated system fixes via planner-specialist TaskGraphs. | `Python` `LangGraph` `Ollama` | [💻 GitHub](https://github.com/VedantJadhav701) |
-| **[TinyVLM](https://github.com/VedantJadhav701/TinyVLM)** | **Lightweight Vision-Language Model** aligning visual embeddings to compact text models for local captioning and VQA. | `PyTorch` `CLIP` `Transformers` | [💻 GitHub](https://github.com/VedantJadhav701/TinyVLM) |
-| **[Demand Intelligence](https://github.com/VedantJadhav701/ai-demand-intelligence-platform)** | **End-to-End Demand Forecasting Engine** turning historical sales into actionable trends, time-series projections, and dashboard insights. | `Pandas` `Sklearn` `FastAPI` `Streamlit` | [🌐 Demo](https://demand-ai.vercel.app/) / [💻 GitHub](https://github.com/VedantJadhav701/ai-demand-intelligence-platform) |
+**AI Engineer Intern, Tech Mahindra (Makers Lab)**, June 2026 to December 2026
 
-</div>
+- Worked on the core team for Indus Terra, a 30-billion-parameter multilingual model for education: testing, evaluating and helping improve it.
+- Built a customer-service chatbot for a telecom company in Indonesia by fine-tuning Qwen3-4B on about 320,000 conversations.
+- Built IndusCraft, an add-on model that adapts Indus Terra to specific uses without retraining the full model.
+
+**AI Engineer Intern, DPulseAI**, October 2025 to April 2026
+
+- Built the vision system that helps an autonomous cleaning robot in Australia recognise the objects around it.
+- Raised a RAG system's retrieval accuracy by 35% and cut its response time by 45%.
+- Compressed models for edge hardware, and set up a Docker and GitHub Actions pipeline that ships updates in under 10 minutes.
+
+## Research
+
+- **Ensemble and Hybrid ML Approaches for Renewable Energy Forecasting.** Accepted, Sigma Journal of Engineering and Natural Sciences. The [conference paper](https://doi.org/10.5281/zenodo.20040403) won Best Paper at ICCTVB-25.
+- **TelecomAI: Domain-Specific Small Language Models for 4G/5G Knowledge and RAN Troubleshooting.** Accepted, NCCT 2026.
+- **[PhysicalMamba](https://doi.org/10.5281/zenodo.20807261): State Space Models for Physical Planning and Robotic Task Execution.** Preprint.
+- **[RecursiveMAS](https://doi.org/10.5281/zenodo.20097645): A Recursive Multi-Agent Latent Coordination Framework for Embodied Task Optimization.** Preprint.
+- **[Patch-MLP-TS](https://doi.org/10.5281/zenodo.23047307): A Channel-Independent, Attention-Free Architecture for Long-Term Time Series Forecasting.** Preprint.
 
 <details>
-  <summary><b>🛠️ Open-Source Utilities & Secondary Projects (Click to Expand)</b></summary>
-  <br/>
-  <ul>
-    <li>
-      <b>Developer Code Intelligence Agent</b>: Completely offline, local developer agent capable of bug localization, automated patch writing, and local validation. <i>(Stack: Python, Ollama, LangGraph)</i>
-    </li>
-    <li>
-      <b>Antigravity Runtime</b>: AI execution runtime focusing on deterministic scheduling, self-healing architectures, and high-frequency audit logs. <i>(Stack: FastAPI, Docker, Python)</i>
-    </li>
-    <li>
-      <b>Research Jarvis</b>: Autonomous agent monitoring arXiv and crawling PDFs, compiling precise research dossiers with semantic search index. <i>(Stack: FAISS, LangChain, Python)</i>
-    </li>
-    <li>
-      <b>LLM KV Optimizer</b>: Research repository focusing on KV-cache size optimization to allow larger context windows during 4-bit local inference. <i>(Stack: PyTorch, CUDA)</i>
-    </li>
-    <li>
-      <b>EcoGuard</b>: Waste classification and collection optimization backed by a full MLOps pipeline for training, testing, and container deployment. <i>(Stack: Docker, OpenCV, Python)</i>
-    </li>
-    <li>
-      <b>Quant Risk Engine</b>: Regime-aware financial risk analyzer executing Monte Carlo simulations to detect portfolio anomalies. <i>(Stack: Streamlit, FastAPI)</i>
-    </li>
-  </ul>
+<summary><b>More papers</b></summary>
+
+<br/>
+
+- [Finance-Aware Knowledge Distillation on Consumer Hardware](https://doi.org/10.5281/zenodo.19943872). Preprint.
+- [When Small Samples Mislead: Uncovering Performance Collapse in Financial Language Models](https://doi.org/10.5281/zenodo.19945937). Preprint.
+- [Machine Learning Models to Predict Levulinic Acid Production from Sugarcane Bagasse](https://doi.org/10.5281/zenodo.20041243). Preprint.
+- [Machine-Learning-Based Optimization of Decarbonisation Process of Magnesium Extraction from Dolomite](https://doi.org/10.5281/zenodo.20040588). Preprint.
+- Small Language Models for Clinical Reasoning and Medical Decision Alignment. Under review.
+
 </details>
 
----
+Research profile: [ORCID](https://orcid.org/0009-0002-6784-9511).
 
-## 🛠️ Technical Stack
+## Awards
 
-<div align="center">
+<img src="./assets/best-paper-award.webp" width="32%" align="right" alt="Vedant holding the Best Research Paper trophy and certificate outside Pimpri Chinchwad University"/>
 
-### 💻 Languages & Frameworks
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+- **1st place**, Code4Society Hackathon 2026
+- **1st place**, CodeApex 24-hour Hackathon, VIT
+- **1st place**, Synquest, IIT Delhi
+- **Best Research Paper**, ICCTVB-25, Sanjay Ghodawat University
+- **3rd place**, National DevCraft Hackathon, IIT Indore
+- **3rd place**, National AI Hackathon, IIT Indore
+- **Top 25**, DecodeX, Mumbai
 
-### 🤖 LLMs & Agentic Ecosystem
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=graphql&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+**Certifications (Coursera, 2025)**
 
-### ⚙️ Backend, MLOps & Databases
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-FF0000?style=for-the-badge&logo=qdrant&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6C37?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
+- Deep Learning Specialization, DeepLearning.AI
+- Supervised Machine Learning, Stanford University
+- Mathematics for Machine Learning and Data Science, DeepLearning.AI
 
-</div>
+<br clear="both"/>
 
----
+## Tools I use
 
-## 🏆 Achievements & Certifications
-
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h4>🏆 Hackathons & Awards</h4>
-      <ul>
-        <li>🥇 <b>1st Place</b> — Code4Society Hackathon (2026)</li>
-        <li>🥇 <b>1st Place</b> — Synquest IIT Delhi (2025)</li>
-        <li>🥇 <b>1st Place</b> — CodeApex 24-Hour Hackathon, VIT (2025)</li>
-        <li>🥉 <b>3rd Place</b> — National DevCraft Hackathon, IIT Indore (2025)</li>
-        <li>🥉 <b>3rd Place</b> — National AI Hackathon, IIT Indore (2025)</li>
-        <li>⭐ <b>Best Research Paper Award</b> — ICCTVB-25, Sanjay Ghodawat University (2025)</li>
-        <li>🎯 <b>Top 25</b> — DecodeX, Mumbai (2025)</li>
-      </ul>
-    </td>
-    <td width="50%">
-      <h4>📜 Certifications</h4>
-      <ul>
-        <li>🎓 <b>Deep Learning Specialization</b><br/><i>DeepLearning.AI (Coursera) — 2025</i></li>
-        <li>🎓 <b>Supervised Machine Learning</b><br/><i>Stanford University (Coursera) — 2025</i></li>
-        <li>🎓 <b>Mathematics for ML & Data Science</b><br/><i>DeepLearning.AI (Coursera) — 2025</i></li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 Live GitHub Analytics
-
-<div align="center">
-
-### 🗃️ Contribution & Activity Metrics
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.shion.dev/api?username=VedantJadhav701&theme=dracula&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" width="100%"/>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=VedantJadhav701&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" width="100%"/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://streak-stats.demolab.com/?user=VedantJadhav701&theme=dracula&hide_border=false" alt="GitHub Streak" width="100%"/>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-### 🏆 GitHub Trophies
-<img src="https://github-profile-trophy-unserori.vercel.app/?username=VedantJadhav701&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" width="100%"/>
-
-<br/><br/>
-
-### 📈 Contribution Heatmap & Productivity
-
-<table width="100%">
-  <tr>
-    <td width="60%" align="center">
-      <img src="https://github-activity-graph.vercel.app/graph?username=VedantJadhav701&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="100%"/>
-    </td>
-    <td width="40%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=VedantJadhav701&theme=dracula" alt="Productive Time" width="100%"/>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-### 💬 Random Dev Quote
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" width="100%"/>
-
-<br/><br/>
-
-<!-- Visitor Counter -->
-<img src="https://komarev.com/ghpvc/?username=VedantJadhav701&color=0F6E56&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:185FA5,100:0F6E56&height=100&section=footer" width="100%"/>
-
-*Building AI systems that are efficient, reliable, and deployable.*<br/>
-**[⬆ Back to top](#)**
-
-</div>
-
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Python, C/C++, TypeScript, Kotlin |
+| **Models** | Pretraining, LoRA and QLoRA, RAG, agents, vision language models, Transformers, Mamba-2, YOLOv8 |
+| **Frameworks** | PyTorch, TensorFlow, Hugging Face Transformers, LangChain, LangGraph, Ollama, MCP |
+| **Inference and edge** | llama.cpp, GGUF quantisation, ONNX Runtime, ROCm, model compression |
+| **Backend and MLOps** | FastAPI, Docker, MLflow, GitHub Actions, drift monitoring |
+| **Data and retrieval** | Qdrant, ChromaDB, FAISS, PostgreSQL, MongoDB |
