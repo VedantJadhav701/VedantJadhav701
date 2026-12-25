@@ -17,6 +17,7 @@ I'm studying B.Tech in AI and ML at Pimpri Chinchwad University, Pune (2023 to 2
 | Project | What it does |
 | :--- | :--- |
 | **[Vedahi](https://vedahi.dpulsai.com)** | AI tutor for Classes 6 to 12, built at DPulseAI. Answers maths and science questions step by step in English and 10 Indian languages. <br/> **82.0% on GSM8K-Indic** |
+| **[TikauRT](https://github.com/VedantJadhav701/TikauRT)** <br/> [Android app](https://github.com/VedantJadhav701/TikauRT/releases/tag/app-v0.1.0) | My own C++ engine for running language models on a phone, offline. If Android closes the app mid-answer, the answer carries on when you open it again. <br/> **As fast as llama.cpp at writing, with 32 MB of private memory instead of 913 MB** |
 | **[AMD&nbsp;LLM&nbsp;Lab](https://amd-llm-lab.vercel.app)** <br/> [Code](https://github.com/VedantJadhav701/AMD_LLM_LAB) | Tells you whether a language model fits your GPU, and how fast it should run, before you download it. <br/> **57 measured runs on an MI300X, 0.5B to 32B** |
 | **[SparkAI&#8209;50M](https://huggingface.co/vedantjadhav701/SparkAI-50M-Instruct)** <br/> [Code](https://github.com/VedantJadhav701/SparkAI) | A hybrid Mamba-2 and attention language model, from data preparation to instruction tuning. <br/> **Trained from scratch on one GPU** |
 | **[AgriEdge&nbsp;AI](https://github.com/VedantJadhav701/AgriEdge-AI)** | Photograph a leaf and it names the disease, then explains what to do. Runs offline on Android. <br/> **92.5% top-1 over 103 classes, under 600 MB RAM** |
@@ -26,7 +27,6 @@ I'm studying B.Tech in AI and ML at Pimpri Chinchwad University, Pune (2023 to 2
 
 ### In development
 
-- **Mobile inference engine.** A C++ engine for running small language models on budget Android phones. On a Moto G54 with Qwen2.5-1.5B it writes about as fast as llama.cpp on its default settings, using 95 MB of private memory instead of 1,031 MB. [Read how it works](https://vedantjadhav-ai.vercel.app/writing/a-phone-llm-engine-with-a-tenth-of-the-memory)
 - **[Maya](https://github.com/VedantJadhav701/maya-desktop-assistant).** A voice assistant for Windows that opens apps, types for you, reads your screen and takes meeting notes. Everything runs on a laptop with a 4 GB GPU.
 
 <details>
@@ -56,7 +56,7 @@ I'm studying B.Tech in AI and ML at Pimpri Chinchwad University, Pune (2023 to 2
 
 ## Writing
 
-- [Same speed, a tenth of the memory: writing my own LLM engine for a phone](https://vedantjadhav-ai.vercel.app/writing/a-phone-llm-engine-with-a-tenth-of-the-memory)
+- [TikauRT: the phone inference engine that does not lose your chat](https://vedantjadhav-ai.vercel.app/writing/tikaurt)
 - [What 57 LLM runs on an AMD MI300X taught me about memory and speed](https://vedantjadhav-ai.vercel.app/writing/57-llm-runs-on-an-mi300x)
 - [Better labels beat a bigger model: teaching a phone to read crop disease](https://vedantjadhav-ai.vercel.app/writing/better-labels-beat-a-bigger-model)
 
