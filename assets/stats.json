@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-25T08:31:07.640796+00:00",
+  "updated_at": "2026-12-26T08:06:11.087796+00:00",
   "username": "VedantJadhav701",
-  "public_repos": 83,
+  "public_repos": 84,
   "followers": 6,
   "following": 7,
-  "total_stars": 168,
-  "total_commits": 821,
-  "total_prs": 1,
-  "total_issues": 1,
-  "total_contributions": 1338,
+  "total_stars": 169,
+  "total_commits": 1041,
+  "total_prs": 15,
+  "total_issues": 9,
+  "total_contributions": 1747,
   "streak": {
-    "current": 15,
+    "current": 16,
     "current_start": "2026-12-11",
-    "current_end": "2026-12-25",
+    "current_end": "2026-12-26",
     "longest": 19,
     "longest_start": "2026-04-27",
     "longest_end": "2026-05-15"
@@ -21,17 +21,17 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 87.81
+      "pct": 87.67
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "pct": 4.33
+      "pct": 4.41
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
-      "pct": 3.22
+      "pct": 3.21
     },
     {
       "name": "Cython",
@@ -60,7 +60,7 @@
     ],
     [
       "TypeScript",
-      11
+      10
     ],
     [
       "JavaScript",
@@ -68,11 +68,11 @@
     ],
     [
       "HTML",
-      4
+      5
     ],
     [
       "Other",
-      6
+      7
     ]
   ]
 }
