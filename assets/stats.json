@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-30T08:57:25.445171+00:00",
+  "updated_at": "2026-12-31T08:55:33.091226+00:00",
   "username": "VedantJadhav701",
-  "public_repos": 84,
-  "followers": 6,
-  "following": 7,
-  "total_stars": 169,
-  "total_commits": 1047,
+  "public_repos": 85,
+  "followers": 5,
+  "following": 8,
+  "total_stars": 170,
+  "total_commits": 1057,
   "total_prs": 15,
   "total_issues": 9,
-  "total_contributions": 2340,
+  "total_contributions": 2469,
   "streak": {
-    "current": 20,
+    "current": 21,
     "current_start": "2026-12-11",
-    "current_end": "2026-12-30",
-    "longest": 20,
+    "current_end": "2026-12-31",
+    "longest": 21,
     "longest_start": "2026-12-11",
-    "longest_end": "2026-12-30"
+    "longest_end": "2026-12-31"
   },
   "languages": [
     {
@@ -60,7 +60,7 @@
     ],
     [
       "TypeScript",
-      10
+      11
     ],
     [
       "JavaScript",
@@ -68,7 +68,7 @@
     ],
     [
       "HTML",
-      5
+      4
     ],
     [
       "Other",
